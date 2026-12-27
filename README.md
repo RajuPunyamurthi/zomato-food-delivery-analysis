@@ -25,17 +25,17 @@ This project explores these factors through data analysis and builds a machine l
 
 ---
 
-## Live Application
 
-**[Open Zomato Food Delivery Analytics & Delivery Time Prediction](YOUR_MAIN_STREAMLIT_APP_URL)**
+## 🚀 Live Application
 
-The combined Streamlit application includes three sections:
+**Explore the deployed project:**
 
-- **Home:** Project introduction and application navigation.
-- **Analytics Dashboard:** Interactive business analytics, KPIs, visualizations, and operational insights.
-- **Delivery Time Prediction:** Estimates food delivery duration in minutes using a trained Gradient Boosting model.
+[![Open Live Application](https://img.shields.io/badge/Streamlit-Live%20Application-red?logo=streamlit)](https://zomato-food-delivery-analysis-nvc7xznxwmmkowfkvewczb.streamlit.app/)
 
----
+The application includes:
+- Interactive Food Delivery Analytics Dashboard
+- Machine Learning Delivery Time Prediction
+
 
 ## Project Workflow
 
